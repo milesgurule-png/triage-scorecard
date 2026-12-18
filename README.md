@@ -11,10 +11,11 @@ Most teams pick a rule like "only CRITICAL" or "EPSS above 0.1" and hope. This t
 <!-- kev-watch:start -->
 ## 🔴 KEV Watch (updates daily)
 
-**24 of 29** vulnerabilities CISA confirmed as exploited in the last 14 days had an EPSS score under 0.1 the day before, so an "EPSS ≥ 0.1" filter would not have flagged them.
+**22 of 27** vulnerabilities CISA confirmed as exploited in the last 14 days had an EPSS score under 0.1 the day before, so an "EPSS ≥ 0.1" filter would not have flagged them.
 
 | Added to KEV | CVE | Vendor / product | EPSS day before | Percentile | EPSS ≥ 0.1? |
 |---|---|---|---:|---:|:---:|
+| 2026-12-17 | [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | not scored | – | – |
 | 2026-12-17 | [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | not scored | – | – |
 | 2026-12-17 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal Core | not scored | – | – |
 | 2026-12-16 | [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) | Zyxel Multiple Firewalls | 0.949 | 99.9% | ✅ flagged |
@@ -22,11 +23,10 @@ Most teams pick a rule like "only CRITICAL" or "EPSS above 0.1" and hope. This t
 | 2026-12-16 | [CVE-2022-32793](https://nvd.nist.gov/vuln/detail/CVE-2022-32793) | Apple Multiple Products | 0.012 | 69.4% | ❌ missed |
 | 2026-12-16 | [CVE-2023-45648](https://nvd.nist.gov/vuln/detail/CVE-2023-45648) | Apache Tomcat | 0.059 | 93.5% | ❌ missed |
 | 2026-12-16 | [CVE-2024-25608](https://nvd.nist.gov/vuln/detail/CVE-2024-25608) | Liferay Portal and DXP | 0.010 | 63.4% | ❌ missed |
-| 2026-12-16 | [CVE-2024-3157](https://nvd.nist.gov/vuln/detail/CVE-2024-3157) | Google Chromium | 0.008 | 59.8% | ❌ missed |
 
 "Not scored" means EPSS had no score for that CVE yet, which is common for brand-new CVEs and is its own blind spot.
 
-Updated 2026-12-17 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/). [Full list →](KEV-WATCH.md)
+Updated 2026-12-18 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/). [Full list →](KEV-WATCH.md)
 <!-- kev-watch:end -->
 
 ## Results: 60 real days (Aug 17 – Oct 15, 2026)
