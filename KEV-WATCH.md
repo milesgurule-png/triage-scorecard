@@ -6,6 +6,10 @@ Every day, this repo checks what EPSS said about each newly confirmed exploited 
 
 | Added to KEV | CVE | Vendor / product | EPSS day before | Percentile | EPSS ≥ 0.1? |
 |---|---|---|---:|---:|:---:|
+| 2026-12-29 | [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | GLPI Project / Teclib GLPI | 0.699 | 99.4% | ✅ flagged |
+| 2026-12-29 | [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | CAREL boss Supervisors | not scored | – | – |
+| 2026-12-29 | [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | Validator Nu.Validator | not scored | – | – |
+| 2026-12-29 | [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | pluginsGLPI GenericObject | 0.007 | 54.2% | ❌ missed |
 | 2026-12-28 | [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | Six Apart Movable Type | 0.022 | 83.8% | ❌ missed |
 | 2026-12-28 | [CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | SonicWall SMA1000 Appliances | 0.020 | 81.8% | ❌ missed |
 | 2026-12-28 | [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | Rocket Software Rocket Terminal Emulator | 0.006 | 49.2% | ❌ missed |
@@ -50,9 +54,7 @@ Every day, this repo checks what EPSS said about each newly confirmed exploited 
 | 2026-12-16 | [CVE-2026-58072](https://nvd.nist.gov/vuln/detail/CVE-2026-58072) | Veeam Service Provider Console | 0.005 | 42.6% | ❌ missed |
 | 2026-12-16 | [CVE-2026-58073](https://nvd.nist.gov/vuln/detail/CVE-2026-58073) | Veeam Service Provider Console | 0.003 | 26.3% | ❌ missed |
 | 2026-12-16 | [CVE-2026-86934](https://nvd.nist.gov/vuln/detail/CVE-2026-86934) | Claris FileMaker Server | 0.003 | 26.2% | ❌ missed |
-| 2026-12-15 | [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | Broadcom VMware vCenter Server | 0.207 | 97.7% | ✅ flagged |
-| 2026-12-15 | [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | ONLYOFFICE Workspace | 0.013 | 71.1% | ❌ missed |
 
 "Not scored" means EPSS had no score for that CVE yet, which is common for brand-new CVEs and is its own blind spot.
 
-Updated 2026-12-28 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/).
+Updated 2026-12-29 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/).
