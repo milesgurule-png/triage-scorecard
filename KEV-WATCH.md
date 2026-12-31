@@ -2,10 +2,11 @@
 
 Every day, this repo checks what EPSS said about each newly confirmed exploited vulnerability **the day before** CISA added it to KEV.
 
-**15 of 17** vulnerabilities CISA confirmed as exploited in the last 14 days had an EPSS score under 0.1 the day before, so an "EPSS ≥ 0.1" filter would not have flagged them.
+**16 of 18** vulnerabilities CISA confirmed as exploited in the last 14 days had an EPSS score under 0.1 the day before, so an "EPSS ≥ 0.1" filter would not have flagged them.
 
 | Added to KEV | CVE | Vendor / product | EPSS day before | Percentile | EPSS ≥ 0.1? |
 |---|---|---|---:|---:|:---:|
+| 2026-12-31 | [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | Halo Service Solutions HaloPSA | 0.014 | 74.9% | ❌ missed |
 | 2026-12-30 | [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | Trellix Trellix HX Console | 0.008 | 58.7% | ❌ missed |
 | 2026-12-30 | [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | Trellix Trellix HX Console | 0.008 | 58.4% | ❌ missed |
 | 2026-12-30 | [CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | Trellix Trellix HX Console | 0.007 | 54.0% | ❌ missed |
@@ -37,10 +38,7 @@ Every day, this repo checks what EPSS said about each newly confirmed exploited 
 | 2026-12-18 | [CVE-2026-155111](https://nvd.nist.gov/vuln/detail/CVE-2026-155111) | Mitel MiCollab | not scored | – | – |
 | 2026-12-18 | [CVE-2026-155112](https://nvd.nist.gov/vuln/detail/CVE-2026-155112) | Mitel MiCollab | not scored | – | – |
 | 2026-12-18 | [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | Mitel MiCollab | not scored | – | – |
-| 2026-12-17 | [CVE-2026-133146](https://nvd.nist.gov/vuln/detail/CVE-2026-133146) | Ping Identity PingAM | not scored | – | – |
-| 2026-12-17 | [CVE-2026-151754](https://nvd.nist.gov/vuln/detail/CVE-2026-151754) | Barracuda Networks Email Security Gateway (ESG) | not scored | – | – |
-| 2026-12-17 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Drupal Core | not scored | – | – |
 
 "Not scored" means EPSS had no score for that CVE yet, which is common for brand-new CVEs and is its own blind spot.
 
-Updated 2026-12-30 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/).
+Updated 2026-12-31 from the [CISA KEV catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [FIRST EPSS](https://www.first.org/epss/).
